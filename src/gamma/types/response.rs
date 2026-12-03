@@ -529,6 +529,7 @@ pub struct Market {
     pub version: Option<serde_json::Value>,
     pub crypto_market_config_id: Option<serde_json::Value>,
     pub crypto_market_config: Option<serde_json::Value>,
+    pub fallback_resolution_type: Option<serde_json::Value>,
 }
 
 /// CLOB rewards configuration for a market.
